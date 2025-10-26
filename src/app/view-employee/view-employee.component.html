@@ -1,0 +1,51 @@
+<div class="max-w-lg mx-auto my-10 p-8 bg-white rounded-xl shadow-md border border-gray-200">
+  <h2 class="text-3xl font-bold text-center text-blue-600 mb-8">Employee Details</h2>
+
+  <div class="space-y-6">
+    <!-- First Name -->
+    <div>
+      <label for="firstName" class="block text-sm font-semibold text-gray-600 mb-1">
+        First Name
+      </label>
+      <div
+        class="px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg text-gray-800 shadow-sm"
+      >
+        {{ employee.firstname }}
+      </div>
+    </div>
+
+    <!-- Last Name -->
+    <div>
+      <label for="lastName" class="block text-sm font-semibold text-gray-600 mb-1">
+        Last Name
+      </label>
+      <div
+        class="px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg text-gray-800 shadow-sm"
+      >
+        {{ employee.lastname }}
+      </div>
+    </div>
+
+    <!-- Email ID -->
+    <div>
+      <label for="emailId" class="block text-sm font-semibold text-gray-600 mb-1">
+        Email ID
+      </label>
+      <div
+        class="px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg text-gray-800 shadow-sm"
+      >
+        {{ employee.emailId }}
+      </div>
+    </div>
+  </div>
+
+  <!-- Back Button -->
+  <div class="mt-8 text-center">
+    <button
+      routerLink="/employees"
+      class="px-6 py-3 bg-blue-600 text-white rounded-lg font-medium hover:bg-blue-700 transition-colors duration-200"
+    >
+      Back to List
+    </button>
+  </div>
+</div>
